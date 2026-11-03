@@ -4,7 +4,7 @@ Sets a uniform execution timeout on Pi's `bash` and `powershell` tools (default 
 
 ## Requirements and Quickstart
 
-Requires `@earendil-works/pi-coding-agent` (tested on Pi `1.1.0`–`1.4.0`). Pi's `powershell` tool runs on Windows.
+Requires `@earendil-works/pi-coding-agent` (tested on Pi `1.1.0`–`1.5.0`). Pi's `powershell` tool runs on Windows.
 
 Install into user settings (or pass `-l` for project settings):
 
@@ -33,4 +33,4 @@ pi -e ./index.ts
 npm run test:docker
 ```
 
-Requires Docker and network access. The script runs tests and `tsc --noEmit` across Pi `1.1.0`–`1.4.0` in temporary containers with source mounted read-only; host dependencies stay unchanged.
+Requires Docker and network access. The script runs tests and `tsc --noEmit` across Pi `1.1.0`–`1.5.0` in temporary containers with source mounted read-only; host dependencies stay unchanged.
