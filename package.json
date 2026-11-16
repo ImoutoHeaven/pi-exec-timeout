@@ -1,14 +1,14 @@
 {
   "name": "pi-bash-timeout",
-  "version": "0.1.1",
-  "description": "Execution-only bash and powershell timeout for Pi, including codemode calls",
+  "version": "0.2.0",
+  "description": "Per-tool registration and forced execution timeout for Pi's bash and powershell tools",
   "private": true,
   "type": "module",
   "pi": {
     "extensions": ["./index.ts"]
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
+    "@earendil-works/pi-coding-agent": "1.5.2"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
