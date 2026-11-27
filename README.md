@@ -4,7 +4,7 @@ Controls whether Pi's `bash` and `powershell` tools are active and enforces per-
 
 ## Requirements and Quickstart
 
-Requires `@earendil-works/pi-coding-agent` `1.5.2`. Pi's `powershell` tool runs on Windows.
+Requires `@earendil-works/pi-coding-agent` `>=1.5.2 <2.0.0` (tested on Pi `1.6.1`). Pi's `powershell` tool runs on Windows.
 
 Install into user settings (or pass `-l` for project settings):
 
@@ -53,4 +53,4 @@ Configure temporary session state with `/shell-timeout` and persist it to `PI_CO
 npm run test:docker
 ```
 
-Requires Docker and network access. The script runs tests and `tsc --noEmit` on Pi `1.5.2` in a temporary container with source mounted read-only; host dependencies stay unchanged.
+Requires Docker and network access. The script runs tests and `tsc --noEmit` on Pi `1.6.1` in a temporary container with source mounted read-only; host dependencies stay unchanged.

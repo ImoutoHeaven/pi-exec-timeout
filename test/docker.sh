@@ -3,7 +3,7 @@ set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 if command -v cygpath >/dev/null 2>&1; then root="$(cygpath -m "$root")"; fi
 docker info >/dev/null
-version="1.5.2"
+version="1.6.1"
 echo "=== Pi $version ==="
 MSYS_NO_PATHCONV=1 docker run --rm \
   --mount "type=bind,src=$root,dst=/src,readonly" \
